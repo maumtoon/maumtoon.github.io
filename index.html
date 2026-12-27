@@ -398,6 +398,17 @@
         gap: 12px;
       }
       .partner-actions .btn { word-break: break-all; }
+      /* 문의 이메일은 줄바꿈 없이 한 줄로 표시 */
+      .btn.btn-email {
+        white-space: nowrap;
+        word-break: normal;
+        overflow-wrap: normal;
+        max-width: 100%;
+        padding-left: 18px;
+        padding-right: 18px;
+        font-size: clamp(0.78rem, 4vw, 1rem);
+        letter-spacing: -0.01em;
+      }
 
       /* ---------- Footer ---------- */
       footer {
@@ -573,7 +584,7 @@
               <p>Not long ago, I sent my 🐶dog of 15 years across the 🌈rainbow bridge, and I still haven't overcome the 😢grief of pet loss. Even so, I want to record the heartwarming moments in everyday life through warm comics.</p>
               <p>I hope these stories give you a moment of rest in your busy day. 🧡</p>
             </div>
-            <p class="about-contact"><a class="btn btn-dm" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a></p>
+            <p class="about-contact"><a class="btn btn-dm btn-email" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a></p>
           </div>
         </div>
       </section>
@@ -587,7 +598,7 @@
           <p>아직 비어 있는 자리입니다.<br />협업·광고 문의는 인스타그램 DM 또는 이메일로 보내주세요.</p>
           <div class="partner-actions">
             <a class="btn btn-dm" href="https://www.instagram.com/maumtoon.kr" target="_blank" rel="noopener">문의: 인스타그램 DM</a>
-            <a class="btn btn-dm" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a>
+            <a class="btn btn-dm btn-email" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a>
           </div>
         </div>
       </section>
