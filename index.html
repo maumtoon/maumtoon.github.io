@@ -237,6 +237,12 @@
         color: var(--ink);
       }
       .about-body p:last-child { margin-bottom: 0; }
+      .about-body .about-contact { margin-top: 22px; }
+      .about-contact .btn {
+        min-height: 50px;
+        font-size: 1rem;
+        word-break: break-all;
+      }
       @media (min-width: 760px) {
         .about-card { grid-template-columns: 340px 1fr; }
         .about-body { padding: 34px 36px; align-self: center; }
@@ -385,6 +391,13 @@
         color: var(--ink-soft);
       }
       .partner-slot .btn { min-height: 50px; font-size: 1rem; }
+      .partner-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      .partner-actions .btn { word-break: break-all; }
 
       /* ---------- Footer ---------- */
       footer {
@@ -557,6 +570,7 @@
             <p>안녕하세요. 제주에서 마음툰을 제작하는 1인 디지털 창작 크리에이터 Lawrence입니다.</p>
             <p>얼마 전, 15년간 함께한 🐶반려견을 🌈무지개다리 너머로 보내고 아직 펫로스의 😢슬픔에서 벗어나지 못하고 있지만, 사소한 하루 속 가슴 뭉클한 순간을 따뜻한 만화로 기록하려 합니다.</p>
             <p>바쁜 일상 속, 잠시 쉬어 가는 이야기가 되길 바랍니다. 🧡</p>
+            <p class="about-contact"><a class="btn btn-dm" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a></p>
           </div>
         </div>
       </section>
@@ -567,8 +581,11 @@
         <p class="section-sub">마음툰과 함께하는 브랜드와 제휴 링크가 이곳에 소개됩니다.</p>
         <div class="partner-slot">
           <p class="slot-label">AD · PARTNER</p>
-          <p>아직 비어 있는 자리입니다.<br />협업·광고 문의는 인스타그램 DM으로 보내주세요.</p>
-          <a class="btn btn-dm" href="https://www.instagram.com/maumtoon.kr" target="_blank" rel="noopener">문의: 인스타그램 DM</a>
+          <p>아직 비어 있는 자리입니다.<br />협업·광고 문의는 인스타그램 DM 또는 이메일로 보내주세요.</p>
+          <div class="partner-actions">
+            <a class="btn btn-dm" href="https://www.instagram.com/maumtoon.kr" target="_blank" rel="noopener">문의: 인스타그램 DM</a>
+            <a class="btn btn-dm" href="mailto:contact@maumtoon.kr">✉️ 문의: contact@maumtoon.kr</a>
+          </div>
         </div>
       </section>
 
